@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Compilados de TypeScript
+dist/
+build/
+
+# Archivos temporales
+*.tmp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración de IDE/Editor
+.vscode/
+.idea/
+
+# Cache de TypeScript
+*.tsbuildinfo
+
+# Entornos
+.env
